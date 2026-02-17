@@ -14,11 +14,11 @@ Platform ini dikembangkan sebagai bagian dari Tesis Magister Informatika dengan 
 ## 🌟 Fitur Utama
 
 *   **Multi-Model Support**: Mengintegrasikan 5 model frontier terkini:
-    *   Claude-3.5-Sonnet (via Perplexity)
+    *   Claude-4.5-Sonnet
     *   Gemini-3.0-Pro
-    *   GPT-4o / GPT-5.2
+    *   GPT-5.2
     *   Grok-4.1
-    *   Sonar (Llama 3.1 based)
+    *   Sonar
 *   **Kontrol Kognitif Granular**: Mendukung level kognitif **LOTS** (C1-C2), **MOTS** (C3), dan **HOTS** (C4-C6), serta mode Campuran (*Mixed Stratified*).
 *   **Format Soal Beragam**: Pilihan Ganda (*Multiple Choice*), Isian Singkat, Benar/Salah, dan Esai.
 *   **PDF Context Aware**: Mendukung unggah materi buku teks (BSE) dengan fitur pemotongan halaman (*page slicing*) otomatis.
