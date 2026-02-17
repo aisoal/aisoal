@@ -33,10 +33,10 @@ Sistem ini dibangun menggunakan arsitektur **Microservices**. Silakan klik link 
 
 | Layanan | Teknologi Utama | Fungsi Utama | Dokumentasi |
 | :--- | :--- | :--- | :--- |
-| **Frontend** | React.js, Chakra-UI | Antarmuka pengguna (UI/UX) | [📄 Lihat Panduan](./frontend/README.md) |
-| **Backend** | Node.js, Express | Logika bisnis, Prompt Engineering, Validasi JSON | [📄 Lihat Panduan](./backend/README.md) |
-| **AI Layer** | Python, perplexity, tiktoken | Gateway LLM, Estimasi Token | [📄 Lihat Panduan](./ai/README.md) |
-| **Database** | MySQL | Penyimpanan data relasional | [📄 Lihat Skema](./database/README.md) |
+| **Frontend** | React.js, Chakra-UI | Antarmuka pengguna (UI/UX) | [📄 Lihat Panduan](https://github.com/aisoal/frontend) |
+| **Backend** | Node.js, Express | Logika bisnis, Prompt Engineering, Validasi JSON | [📄 Lihat Panduan](https://github.com/aisoal/backend) |
+| **AI Layer** | Python, perplexity, tiktoken | Gateway LLM, Estimasi Token | [📄 Lihat Panduan](https://github.com/aisoal/ai) |
+| **Database** | MySQL | Penyimpanan data relasional | [📄 Lihat Skema](https://github.com/aisoal/database) |
 
 ---
 
